@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+- The trigger button, page markers and any open dialog appeared on printed
+  pages and in "Save as PDF" output. The widget is now hidden under
+  `@media print`, along with the pin-mode tint.
+
 ## 0.2.0 — 2026-09-01
 
 ### Added
