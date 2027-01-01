@@ -516,3 +516,15 @@ html.pinpoint-active body::after {
   background: rgba(220, 38, 38, 0.04);
   z-index: 2147483400;
 }
+
+/* The widget is a tool for the screen: keep it off anything the host page prints. */
+@media print {
+  .pinpoint,
+  .pinpoint-layer,
+  .pinpoint-dialog {
+    display: none !important;
+  }
+  html.pinpoint-active body::after {
+    content: none;
+  }
+}
